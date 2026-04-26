@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Models
+*.pkl
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+
